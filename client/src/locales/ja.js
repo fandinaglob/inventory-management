@@ -192,6 +192,49 @@ export default {
     }
   },
 
+  // Performance Reports
+  reports: {
+    title: 'パフォーマンスレポート',
+    description: '四半期ごとの業績指標と月次推移を表示',
+    loading: 'レポートを読み込み中...',
+    loadError: 'レポートの読み込みに失敗しました',
+    noData: '選択したフィルターに該当するレポートデータがありません',
+    quarterly: {
+      title: '四半期業績',
+      quarter: '四半期',
+      totalOrders: '総注文数',
+      totalRevenue: '総売上',
+      avgOrderValue: '平均注文額',
+      fulfillmentRate: '履行率'
+    },
+    monthlyTrend: {
+      title: '月次売上推移'
+    },
+    monthOverMonth: {
+      title: '前月比分析',
+      month: '月',
+      orders: '注文数',
+      revenue: '売上',
+      change: '変化',
+      growthRate: '成長率',
+      notApplicable: '該当なし'
+    },
+    summary: {
+      totalRevenueYtd: '年初来総売上',
+      avgMonthlyRevenue: '月平均売上',
+      totalOrdersYtd: '年初来総注文数',
+      bestQuarter: '最高業績四半期'
+    }
+  },
+
+  // Quarter labels (keys match the backend's quarter codes)
+  quarters: {
+    'Q1-2025': '2025年 第1四半期',
+    'Q2-2025': '2025年 第2四半期',
+    'Q3-2025': '2025年 第3四半期',
+    'Q4-2025': '2025年 第4四半期'
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
